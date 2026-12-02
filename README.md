@@ -1,19 +1,41 @@
-# Hi, I'm Safae 👋
 
-Final-year cybersecurity engineering student (ENSAT, Tangier) focused on **GRC, risk management and security audit**, with a hands-on technical background.
+# Hi, I'm Safae Sahih 👋
 
-## What I work on
-- 📋 ISO/IEC 27001:2022, NIS2, ANSSI guidelines, NIST CSF
-- ⚠️ Risk analysis (ISO 27005, EBIOS RM) and audit methodology
-- 🔐 Active Directory security, 21 Hack The Box machines, web security (OWASP Top 10)
-- 🐍 Python and Bash automation for compliance and audit tasks
+### Cybersecurity Engineering Student | IT Audit | GRC | IAM
 
-## Featured projects
-- **grc-framework-crosswalk**: ISO 27001 ↔ NIS2 ↔ ANSSI ↔ NIST CSF ↔ Loi 05-20 mapping *(in progress)*
-- More coming: EBIOS RM case study, ISMS starter kit, audit automation in Python
+Final-year engineering student in Cybersecurity and
+Cyberintelligence at ENSA Tangier, Morocco.
 
-## Currently
-- Looking for a 6-month PFE in cybersecurity (GRC / risk), starting February 2027
-- Studying: ISO 27001 Lead Implementer, EBIOS RM
+## Areas of Interest
 
-📫 [LinkedIn](https://www.linkedin.com/in/safae-sahih-b31228270/) · safazsahih@gmail.com
+- IT Audit & Internal Controls
+- Governance, Risk & Compliance (GRC)
+- Identity & Access Management (IAM)
+- Cybersecurity Risk Management
+- Information Security Governance
+
+## Frameworks & Standards
+
+- ISO/IEC 27001:2022
+- ISO/IEC 27005
+- NIS2
+- ANSSI
+- NIST CSF
+- OWASP Top 10
+
+## Technical Skills
+
+- Active Directory, GPO, RBAC
+- Windows Server & Linux
+- Python, Bash, SQL, JavaScript
+- Vulnerability Assessment
+- Risk Assessment & Audit Documentation
+
+## Current Objective
+
+Seeking a 6-month graduation internship (PFE)
+starting in February 2027 in IT Audit, GRC or IAM.
+
+## Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/safae-sahih-b31228270/)
